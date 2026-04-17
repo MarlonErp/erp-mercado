@@ -1,0 +1,8 @@
+{
+  "name": "Leitor NFC-e",
+  "description": "App para escanear e extrair dados de NFC-e (Nota Fiscal de Consumidor Eletrônica) da SEFAZ.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0052CC;
+  --color-brand-primary-dark: #0747A6;
+  --color-brand-bg: #F4F5F7;
+  --color-brand-text: #172B4D;
+  --color-brand-sub: #5E6C84;
+  --color-brand-card: #FFFFFF;
+  --color-brand-divider: #EBECF0;
+  --color-brand-accent: #36B37E;
+  --color-brand-badge-bg: #E3FCEF;
+  --color-brand-badge-text: #006644;
+  --font-sf: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer utilities {
+  .markdown-body h1 {
+    @apply text-3xl font-bold mb-6 text-brand-text border-b border-brand-divider pb-2;
+  }
+  .markdown-body h3 {
+    @apply text-xl font-semibold mt-8 mb-4 text-brand-text;
+  }
+  .markdown-body p {
+    @apply mb-4 text-brand-sub leading-relaxed;
+  }
+  .markdown-body pre {
+    @apply bg-[#1C1E21] text-[#9CDCFE] p-4 rounded-lg overflow-x-auto mb-6 text-[11px] font-mono leading-relaxed;
+  }
+  .markdown-body code:not(pre code) {
+    @apply bg-brand-bg text-brand-primary px-1.5 py-0.5 rounded text-sm font-mono border border-brand-divider;
+  }
+  .markdown-body ul {
+    @apply mb-6 list-none;
+  }
+  .markdown-body li {
+    @apply text-brand-sub mb-2;
+  }
+  .markdown-body blockquote {
+    @apply border-l-4 border-brand-accent pl-4 italic text-brand-sub my-4;
+  }
+  .markdown-body hr {
+    @apply my-8 border-brand-divider;
+  }
+}
+
